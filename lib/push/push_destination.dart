@@ -18,7 +18,8 @@ PushDestination? pushDestinationFromData(Map<String, dynamic> data) {
 int tabForPushDestination(PushDestination destination) =>
     destination == PushDestination.fridgeNote ? 2 : 1;
 
-String labelForPushDestination(PushDestination destination) => switch (destination) {
+String labelForPushDestination(PushDestination destination) =>
+    switch (destination) {
       PushDestination.fridgeNote => 'A new fridge note is waiting for you.',
       PushDestination.sameThought => 'Your person invited you to Same Thought.',
       PushDestination.doodle => 'Your partner shared a doodle update.',

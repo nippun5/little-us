@@ -20,13 +20,16 @@ const questions = [
     'Outdoor adventure and hiking',
     'A scenic road trip with lots of stops',
   ]),
-  Question('If we won the lottery tomorrow, what is the first thing I would want to buy?', [
-    'Our dream house',
-    'First-class tickets around the world',
-    'A luxury car or boat',
-    'Investments so we never work again',
-  ]),
-  Question('What kind of pet would I most want to get together in the future?', [
+  Question(
+      'If we won the lottery tomorrow, what is the first thing I would want to buy?',
+      [
+        'Our dream house',
+        'First-class tickets around the world',
+        'A luxury car or boat',
+        'Investments so we never work again',
+      ]),
+  Question(
+      'What kind of pet would I most want to get together in the future?', [
     'A big, energetic dog',
     'A chill, cuddly cat',
     'A small, low-maintenance pet',
@@ -62,7 +65,8 @@ const questions = [
     'Visiting a bucket-list country',
     'Saving up a huge emergency fund',
   ]),
-  Question('If we had to move to another country for a year, where would I pick?', [
+  Question(
+      'If we had to move to another country for a year, where would I pick?', [
     'Italy or Spain',
     'Japan or South Korea',
     'Australia or New Zealand',
@@ -236,7 +240,8 @@ const questions = [
     'Harry Potter or Star Wars',
     'A 90s/2000s family comedy',
   ]),
-  Question('What was my favorite thing to do on a snow day or rainy day as a kid?', [
+  Question(
+      'What was my favorite thing to do on a snow day or rainy day as a kid?', [
     'Build a blanket fort',
     'Play video games all day',
     'Watch movies with hot chocolate',
@@ -288,7 +293,8 @@ const questions = [
     'A city or sightseeing trip',
     'A road trip or weekend cabin stay',
   ]),
-  Question('What is the funniest moment we\'ve shared that still makes me laugh?', [
+  Question(
+      'What is the funniest moment we\'ve shared that still makes me laugh?', [
     'A travel or navigation disaster',
     'An inside joke that went too far',
     'A cooking fail or messy moment',
@@ -346,12 +352,14 @@ const questions = [
     'Chocolate or M&Ms',
     'Nachos or a pretzel',
   ]),
-  Question('If I could only eat one dessert for the rest of my life, what would it be?', [
-    'Warm chocolate chip cookies or brownies',
-    'Ice cream or gelato',
-    'Cheesecake or pie',
-    'Tiramisu or a fruit tart',
-  ]),
+  Question(
+      'If I could only eat one dessert for the rest of my life, what would it be?',
+      [
+        'Warm chocolate chip cookies or brownies',
+        'Ice cream or gelato',
+        'Cheesecake or pie',
+        'Tiramisu or a fruit tart',
+      ]),
   Question('What is my spice tolerance level?', [
     'Mild—no heat please',
     'Medium—a little kick is nice',
@@ -392,7 +400,8 @@ const questions = [
 // ==========================================
 // 7. FLIRTY AND SPICY (10 Questions)
 // ==========================================
-  Question('What is the quickest way for you to turn me on without touching me?', [
+  Question(
+      'What is the quickest way for you to turn me on without touching me?', [
     'A flirty or spicy text during the day',
     'Giving me intense eye contact from across the room',
     'Whispering something bold in my ear',
@@ -410,12 +419,14 @@ const questions = [
     'Athletic wear or gym clothes',
     'Lingerie or nothing at all',
   ]),
-  Question('Where is the most adventurous place I\'d want to sneak a make-out session?', [
-    'In the backseat of a car',
-    'At a crowded bar or party',
-    'On a secluded beach or hiking trail',
-    'In an elevator or dressing room',
-  ]),
+  Question(
+      'Where is the most adventurous place I\'d want to sneak a make-out session?',
+      [
+        'In the backseat of a car',
+        'At a crowded bar or party',
+        'On a secluded beach or hiking trail',
+        'In an elevator or dressing room',
+      ]),
   Question('What is my favorite time of day to get spicy?', [
     'First thing in the morning',
     'A spontaneous afternoon quickie',
@@ -434,24 +445,28 @@ const questions = [
     'I prefer hearing it more than saying it',
     'I\'d rather let body language do the talking',
   ]),
-  Question('What is my favorite way to build tension before getting into bed?', [
+  Question(
+      'What is my favorite way to build tension before getting into bed?', [
     'A long, teasing massage',
     'Flirting and touching all night on a date',
     'Drinking wine and playing a flirty game',
     'Jumping straight into it with no waiting',
   ]),
-  Question('What is a subtle thing you do that I find unexpectedly attractive?', [
+  Question(
+      'What is a subtle thing you do that I find unexpectedly attractive?', [
     'When you\'re super focused on a task',
     'When you\'re driving with one hand',
     'When you\'re cooking or taking charge',
     'When you\'re just waking up with messy hair',
   ]),
-  Question('If we had a whole hotel weekend to ourselves, what would I want to do first?', [
-    'Not leave the bed for the first few hours',
-    'Order room service and pop champagne',
-    'Take a long, steamy shower together',
-    'Go out for drinks to build the anticipation',
-  ]),
+  Question(
+      'If we had a whole hotel weekend to ourselves, what would I want to do first?',
+      [
+        'Not leave the bed for the first few hours',
+        'Order room service and pop champagne',
+        'Take a long, steamy shower together',
+        'Go out for drinks to build the anticipation',
+      ]),
 
 // ==========================================
 // 8. INTIMATES (10 Questions)

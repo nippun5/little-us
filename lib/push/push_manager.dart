@@ -43,7 +43,9 @@ class PushManager {
       }
     });
     _tokens = FirebaseMessaging.instance.onTokenRefresh.listen(
-      (token) { unawaited(_onNewToken(token)); },
+      (token) {
+        unawaited(_onNewToken(token));
+      },
       onError: (Object e) => debugPrint('FCM token refresh failed: $e'),
     );
     _auth = client.auth.onAuthStateChange.listen((_) {
@@ -76,12 +78,15 @@ class PushManager {
     enabled.value = wanted;
     if (!wanted) return;
     try {
-      final settings = await FirebaseMessaging.instance.getNotificationSettings();
+      final settings =
+          await FirebaseMessaging.instance.getNotificationSettings();
       if (settings.authorizationStatus != AuthorizationStatus.authorized &&
-          settings.authorizationStatus != AuthorizationStatus.provisional) return;
+          settings.authorizationStatus != AuthorizationStatus.provisional)
+        return;
       if (!kIsWeb && defaultTargetPlatform == TargetPlatform.iOS) {
         final apns = await FirebaseMessaging.instance.getAPNSToken();
-        if (apns == null) return; // Retry on resume; do not call getToken too early.
+        if (apns == null)
+          return; // Retry on resume; do not call getToken too early.
       }
       final token = await FirebaseMessaging.instance.getToken();
       if (token != null) await _register(token);
@@ -93,7 +98,9 @@ class PushManager {
   Future<void> _onNewToken(String token) async {
     final user = client.auth.currentUser;
     if (user == null || prefs.getBool(_prefKey(user.id)) != true) return;
-    try { await _register(token); } catch (e) {
+    try {
+      await _register(token);
+    } catch (e) {
       debugPrint('Push token registration failed: $e');
     }
   }
@@ -104,7 +111,8 @@ class PushManager {
     if (token == _registeredToken) return;
     await client.rpc('push_register_token', params: {
       'p_token': token,
-      'p_platform': defaultTargetPlatform == TargetPlatform.iOS ? 'ios' : 'android',
+      'p_platform':
+          defaultTargetPlatform == TargetPlatform.iOS ? 'ios' : 'android',
     });
     _registeredToken = token;
   }
@@ -115,11 +123,14 @@ class PushManager {
     if (user == null) throw StateError('Sign in to enable notifications.');
     if (value) {
       final permission = await FirebaseMessaging.instance.requestPermission(
-        alert: true, badge: true, sound: true,
+        alert: true,
+        badge: true,
+        sound: true,
       );
       if (permission.authorizationStatus != AuthorizationStatus.authorized &&
           permission.authorizationStatus != AuthorizationStatus.provisional) {
-        throw StateError('Notifications are not allowed. Enable them in device Settings.');
+        throw StateError(
+            'Notifications are not allowed. Enable them in device Settings.');
       }
       await prefs.setBool(_prefKey(user.id), true);
       enabled.value = true;

@@ -11,6 +11,7 @@ import 'push/push_settings_card.dart';
 import 'push/push_destination.dart';
 import 'models.dart';
 import 'store.dart';
+import 'together/together_screen.dart';
 import 'game/round_score.dart';
 import 'game/doodle/doodle_screen.dart';
 import 'game/same_thought/same_thought_screen.dart';
@@ -41,14 +42,16 @@ Future<void> main() async {
   final store = AppStore(await SharedPreferences.getInstance(), client: client);
   await store.init();
   // Partner push is opt-in and mobile-only; offline/web demos still work.
-  if (!kIsWeb && client != null &&
+  if (!kIsWeb &&
+      client != null &&
       (defaultTargetPlatform == TargetPlatform.android ||
-       defaultTargetPlatform == TargetPlatform.iOS)) {
+          defaultTargetPlatform == TargetPlatform.iOS)) {
     try {
       await Firebase.initializeApp(
         options: DefaultFirebaseOptions.currentPlatform,
       );
-      final push = PushManager(client: client, prefs: store.prefs, inDemo: () => store.demo);
+      final push = PushManager(
+          client: client, prefs: store.prefs, inDemo: () => store.demo);
       PushManager.instance = push;
       unawaited(push.start().catchError((Object error) {
         debugPrint('Partner push unavailable: $error');
@@ -380,10 +383,12 @@ class _HomeShellState extends State<HomeShell> with WidgetsBindingObserver {
       if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(SnackBar(
         content: Text(labelForPushDestination(destination)),
-        action: SnackBarAction(label: 'View', onPressed: () {
-          setState(() => tab = tabForPushDestination(destination));
-          unawaited(s.refresh());
-        }),
+        action: SnackBarAction(
+            label: 'View',
+            onPressed: () {
+              setState(() => tab = tabForPushDestination(destination));
+              unawaited(s.refresh());
+            }),
       ));
     });
     WidgetsBinding.instance.addPostFrameCallback((_) => _onPartnerPush());
@@ -1101,7 +1106,37 @@ class _HomeShellState extends State<HomeShell> with WidgetsBindingObserver {
         heading('A home, your way.', size: 33),
         const SizedBox(height: 12),
         small('Earn hearts by showing up for each other.'),
+        const SizedBox(height: 16),
+        // TOGETHER_FUND_ENTRY_V1
+        card(
+          color: lilac,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Text('Our Together Fund 💕',
+                  style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800)),
+              const SizedBox(height: 6),
+              const Text(
+                  'Choose a shared goal, agree, and put your hearts toward it.'),
+              const SizedBox(height: 10),
+              SizedBox(
+                width: double.infinity,
+                child: FilledButton.icon(
+                  onPressed: !s.paired && !s.demo
+                      ? null
+                      : () =>
+                          Navigator.of(context).push(MaterialPageRoute<void>(
+                            builder: (_) => OurTogetherFundScreen(store: s),
+                          )),
+                  icon: const Icon(Icons.favorite_outline),
+                  label: const Text('Open Our Together Fund'),
+                ),
+              ),
+            ],
+          ),
+        ),
         const SizedBox(height: 20),
+
         RoomPicker(store: s),
         const SizedBox(height: 12),
         s.currentRoom == 'garage'
