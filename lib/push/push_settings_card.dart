@@ -21,7 +21,9 @@ class _PushSettingsCardState extends State<PushSettingsCard> {
       await manager.setEnabled(next);
       if (mounted && next) {
         ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('Notifications enabled. iOS delivery may need APNs setup.')),
+          const SnackBar(
+              content: Text(
+                  'Notifications enabled. iOS delivery may need APNs setup.')),
         );
       }
     } catch (e) {
@@ -43,7 +45,8 @@ class _PushSettingsCardState extends State<PushSettingsCard> {
       return const ListTile(
         leading: Icon(Icons.notifications_off_outlined),
         title: Text('Partner notifications'),
-        subtitle: Text('Finish Firebase setup to enable notifications on this device.'),
+        subtitle: Text(
+            'Finish Firebase setup to enable notifications on this device.'),
       );
     }
     return ValueListenableBuilder<bool>(
