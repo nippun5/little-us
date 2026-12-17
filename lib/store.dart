@@ -644,6 +644,7 @@ class AppStore extends ChangeNotifier {
       await prefs.remove('fridge_pin_demo');
       await prefs.remove('room_demo');
       await prefs.remove('demo_state');
+      await prefs.remove('little_us_word_bridge_demo_v1');
       await prefs.remove('little_us_together_demo_v1');
       await prefs.remove('little_us_finish_my_doodle_demo_v1');
       await BeachActivityJournal.clear(prefs, widgetScope);
