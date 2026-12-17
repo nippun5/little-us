@@ -11,6 +11,7 @@ import 'push/push_settings_card.dart';
 import 'push/push_destination.dart';
 import 'models.dart';
 import 'store.dart';
+import 'game/word_bridge/word_bridge_screen.dart';
 import 'together/together_screen.dart';
 import 'game/round_score.dart';
 import 'game/doodle/doodle_screen.dart';
@@ -799,6 +800,39 @@ class _HomeShellState extends State<HomeShell> with WidgetsBindingObserver {
         ),
       );
   List<Widget> playPage() => [
+        // WORD_BRIDGE_PLAY_CARD_V1
+        card(
+          color: lilac,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Row(children: [
+                Icon(Icons.spellcheck_rounded, color: ink),
+                SizedBox(width: 9),
+                Expanded(child: Text('Word Bridge 💕',
+                  style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800))),
+              ]),
+              const SizedBox(height: 8),
+              const Text('One letter closer, together. Take turns live or later.'),
+              const SizedBox(height: 6),
+              const Text('3 shared hearts per valid letter change.'),
+              const SizedBox(height: 12),
+              SizedBox(
+                width: double.infinity,
+                child: FilledButton.icon(
+                  onPressed: !s.paired && !s.demo ? null : () =>
+                    Navigator.of(context).push(MaterialPageRoute<void>(
+                      builder: (_) => WordBridgeScreen(store: s),
+                    )),
+                  icon: const Icon(Icons.play_arrow_rounded),
+                  label: const Text('Open Word Bridge'),
+                ),
+              ),
+            ],
+          ),
+        ),
+        const SizedBox(height: 18),
+
         // FINISH_MY_DOODLE_PLAY_CARD
         card(
           color: mint,

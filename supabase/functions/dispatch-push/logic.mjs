@@ -16,6 +16,18 @@ export const templates = Object.freeze({
     title: 'Your doodle is finished ✨',
     body: 'Your partner completed your drawing.',
   },
+  word_bridge_invite: {
+    title: 'Word Bridge invitation 💕',
+    body: 'Your person invited you to solve a word puzzle together.',
+  },
+  word_bridge_turn: {
+    title: 'Your turn in Word Bridge 🔤',
+    body: 'Your partner changed a letter. One letter closer!',
+  },
+  word_bridge_finished: {
+    title: 'Your Word Bridge is complete 🎉',
+    body: 'You reached the destination word together.',
+  },
 });
 
 export function notificationForKind(kind) {
