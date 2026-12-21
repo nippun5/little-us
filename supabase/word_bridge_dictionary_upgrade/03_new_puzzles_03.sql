@@ -1,0 +1,35 @@
+-- Generated Word Bridge dictionary update. Safe to rerun.
+BEGIN;
+INSERT INTO public.wb_puzzles(start_word,end_word,difficulty,optimal_moves,shortest_path,enabled) VALUES
+('hasps','snick','hard',10,array['hasps','harps','harls','hails','sails','sains','saint','stint','stink','stick','snick']::text[],true),
+('styli','celts','hard',8,array['styli','style','stale','state','stats','seats','beats','belts','celts']::text[],true),
+('scalp','quite','hard',7,array['scalp','scale','scare','share','shire','shite','suite','quite']::text[],true),
+('savoy','sofar','hard',8,array['savoy','savor','saver','paver','paler','poler','polar','solar','sofar']::text[],true),
+('petty','pipit','hard',8,array['petty','patty','panty','pants','panes','pines','pipes','pipet','pipit']::text[],true),
+('fools','bides','hard',6,array['fools','foils','boils','bolls','boles','bodes','bides']::text[],true),
+('hexad','pulpy','hard',9,array['hexad','hexed','hewed','hawed','haled','hales','pales','palps','pulps','pulpy']::text[],true),
+('grans','hunky','hard',8,array['grans','geans','beans','beads','bends','bunds','bunks','hunks','hunky']::text[],true),
+('heals','mimer','hard',6,array['heals','herls','heres','hires','mires','mimes','mimer']::text[],true),
+('basal','ploys','hard',9,array['basal','basil','basis','basks','bosks','books','boots','blots','plots','ploys']::text[],true),
+('dived','zebus','hard',7,array['dived','dined','dines','denes','dents','debts','debus','zebus']::text[],true),
+('patty','snort','hard',9,array['patty','potty','pouty','pouts','pours','sours','spurs','spurt','sport','snort']::text[],true),
+('palsy','shall','hard',9,array['palsy','pally','dally','daily','drily','drill','trill','thill','shill','shall']::text[],true),
+('gloom','shape','hard',9,array['gloom','gloop','sloop','scoop','scoot','shoot','short','shore','share','shape']::text[],true),
+('canty','kiefs','hard',7,array['canty','cants','bants','bents','beets','beefs','keefs','kiefs']::text[],true),
+('batty','molar','hard',6,array['batty','batts','botts','bolts','bolas','molas','molar']::text[],true),
+('nooks','rifer','hard',6,array['nooks','nocks','nicks','ricks','rices','ricer','rifer']::text[],true),
+('tsars','clods','hard',7,array['tsars','tears','bears','beats','blats','blots','clots','clods']::text[],true),
+('ratty','smarm','hard',10,array['ratty','batty','batts','botts','boats','boars','soars','stars','start','smart','smarm']::text[],true),
+('theme','stour','hard',8,array['theme','there','where','whore','shore','short','shout','stout','stour']::text[],true),
+('gummy','lobed','hard',7,array['gummy','gammy','gamey','gamed','lamed','laved','loved','lobed']::text[],true),
+('idles','unmet','hard',6,array['idles','isles','islet','inlet','inset','unset','unmet']::text[],true),
+('chime','sewed','hard',9,array['chime','chine','chins','coins','conns','cones','coned','cowed','sowed','sewed']::text[],true),
+('doggo','reded','hard',10,array['doggo','doggy','boggy','bogey','pogey','pokey','poked','coked','coded','ceded','reded']::text[],true),
+('waxed','reuse','hard',9,array['waxed','waled','wales','rales','roles','roues','routs','route','rouse','reuse']::text[],true),
+('rinds','color','hard',8,array['rinds','kinds','kinos','kilos','kolos','solos','solon','colon','color']::text[],true),
+('shown','helps','hard',8,array['shown','shewn','shews','sheds','seeds','heeds','heads','heaps','helps']::text[],true),
+('calms','brick','hard',9,array['calms','calls','palls','pails','pains','paint','print','prink','brink','brick']::text[],true),
+('nulls','bleat','hard',10,array['nulls','bulls','bells','belts','beats','beaus','beaut','beast','blast','blest','bleat']::text[],true),
+('baled','smirk','hard',9,array['baled','baked','baker','saker','sayer','shyer','shier','shirr','shirk','smirk']::text[],true)
+ON CONFLICT (start_word,end_word) DO UPDATE SET difficulty=EXCLUDED.difficulty, optimal_moves=EXCLUDED.optimal_moves, shortest_path=EXCLUDED.shortest_path, enabled=true;
+COMMIT;

@@ -1,0 +1,24 @@
+{
+  "source": "English Speller Database (ESDB/SCOWL), en-wl/wordlist-diff",
+  "release": "rel-2026.02.25",
+  "source_wordlists": [
+    "en_US-large.txt",
+    "en_GB-large.txt"
+  ],
+  "include_proper_nouns_and_acronyms": false,
+  "original_words_retained": 2651,
+  "manually_verified_additions": 0,
+  "accepted_words": 11591,
+  "words_by_length": {
+    "3": 1028,
+    "4": 3507,
+    "5": 7056
+  },
+  "original_puzzles_recomputed": 270,
+  "new_puzzles_generated": 270,
+  "retrieved_at_utc": "2026-12-21T19:43:31.915495+00:00",
+  "source_sha256": [
+    "fa1f9a1382df724be887d3a5d2d743095e6f33fc0949ebb22415c1554bb42fa7",
+    "cde5031d8719181cb03c045c4af1e7c20052e9afe09118c5a5e616beed95ea61"
+  ]
+}

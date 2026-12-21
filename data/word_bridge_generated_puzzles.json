@@ -1,0 +1,3242 @@
+[
+  {
+    "start": "act",
+    "end": "add",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "aim",
+    "end": "lee",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "air",
+    "end": "bye",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "alb",
+    "end": "mig",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "along",
+    "end": "prick",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "ancy",
+    "end": "alba",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "ant",
+    "end": "bud",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "apace",
+    "end": "spell",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "apps",
+    "end": "bibl",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "apt",
+    "end": "twp",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "areas",
+    "end": "erase",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "arr",
+    "end": "mis",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "art",
+    "end": "rad",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "asks",
+    "end": "sris",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "atony",
+    "end": "stour",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "auger",
+    "end": "rails",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "awe",
+    "end": "eye",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "awry",
+    "end": "scar",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "axe",
+    "end": "rte",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "aye",
+    "end": "bid",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "baled",
+    "end": "smirk",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "barge",
+    "end": "shook",
+    "difficulty": "hard",
+    "optimal_moves": 10
+  },
+  {
+    "start": "basal",
+    "end": "ploys",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "bass",
+    "end": "murk",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "batty",
+    "end": "molar",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "bench",
+    "end": "latch",
+    "difficulty": "hard",
+    "optimal_moves": 4
+  },
+  {
+    "start": "bench",
+    "end": "plops",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "bet",
+    "end": "hit",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "bid",
+    "end": "sly",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "bit",
+    "end": "far",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "bloc",
+    "end": "hung",
+    "difficulty": "medium",
+    "optimal_moves": 7
+  },
+  {
+    "start": "boats",
+    "end": "shown",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "bold",
+    "end": "jook",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "boles",
+    "end": "yamen",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "bone",
+    "end": "mock",
+    "difficulty": "medium",
+    "optimal_moves": 3
+  },
+  {
+    "start": "boom",
+    "end": "hear",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "bore",
+    "end": "drys",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "bowed",
+    "end": "rivet",
+    "difficulty": "hard",
+    "optimal_moves": 4
+  },
+  {
+    "start": "box",
+    "end": "rob",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "boxer",
+    "end": "rider",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "brad",
+    "end": "lint",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "brake",
+    "end": "beard",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "bravo",
+    "end": "bower",
+    "difficulty": "hard",
+    "optimal_moves": 10
+  },
+  {
+    "start": "brits",
+    "end": "massy",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "bruin",
+    "end": "guide",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "bruit",
+    "end": "brave",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "brunt",
+    "end": "bleed",
+    "difficulty": "hard",
+    "optimal_moves": 4
+  },
+  {
+    "start": "brush",
+    "end": "chink",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "bub",
+    "end": "wow",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "buck",
+    "end": "sims",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "bud",
+    "end": "sub",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "bumfs",
+    "end": "lodge",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "burl",
+    "end": "gold",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "bust",
+    "end": "flow",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "but",
+    "end": "tea",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "caky",
+    "end": "lain",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "calm",
+    "end": "sunk",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "calms",
+    "end": "brick",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "cams",
+    "end": "brio",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "canty",
+    "end": "kiefs",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "cay",
+    "end": "spa",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "cent",
+    "end": "life",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "chase",
+    "end": "quite",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "cheat",
+    "end": "gloss",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "check",
+    "end": "flood",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "chime",
+    "end": "sewed",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "chit",
+    "end": "hall",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "chose",
+    "end": "storm",
+    "difficulty": "hard",
+    "optimal_moves": 4
+  },
+  {
+    "start": "clash",
+    "end": "wheat",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "clay",
+    "end": "flee",
+    "difficulty": "medium",
+    "optimal_moves": 3
+  },
+  {
+    "start": "click",
+    "end": "grace",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "clink",
+    "end": "sharp",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "clip",
+    "end": "cone",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "clop",
+    "end": "wale",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "coast",
+    "end": "whole",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "coat",
+    "end": "held",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "cod",
+    "end": "buy",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "com",
+    "end": "pat",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "cosh",
+    "end": "gamb",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "cove",
+    "end": "barm",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "crash",
+    "end": "click",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "crate",
+    "end": "groan",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "creak",
+    "end": "class",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "cream",
+    "end": "fives",
+    "difficulty": "hard",
+    "optimal_moves": 10
+  },
+  {
+    "start": "crime",
+    "end": "trade",
+    "difficulty": "hard",
+    "optimal_moves": 4
+  },
+  {
+    "start": "crone",
+    "end": "quids",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "crud",
+    "end": "zest",
+    "difficulty": "medium",
+    "optimal_moves": 7
+  },
+  {
+    "start": "crush",
+    "end": "chink",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "cry",
+    "end": "rag",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "dance",
+    "end": "clock",
+    "difficulty": "hard",
+    "optimal_moves": 10
+  },
+  {
+    "start": "date",
+    "end": "wits",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "daw",
+    "end": "guv",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "deer",
+    "end": "bond",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "den",
+    "end": "new",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "denes",
+    "end": "curdy",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "dense",
+    "end": "write",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "dep",
+    "end": "man",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "din",
+    "end": "pet",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "ding",
+    "end": "okes",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "dink",
+    "end": "tach",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "dip",
+    "end": "red",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "dived",
+    "end": "zebus",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "dodgy",
+    "end": "class",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "doe",
+    "end": "wow",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "doggo",
+    "end": "reded",
+    "difficulty": "hard",
+    "optimal_moves": 10
+  },
+  {
+    "start": "don",
+    "end": "wit",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "door",
+    "end": "sobs",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "dopa",
+    "end": "cult",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "dows",
+    "end": "heme",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "dox",
+    "end": "kef",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "dread",
+    "end": "slang",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "drift",
+    "end": "passe",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "drink",
+    "end": "bread",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "drive",
+    "end": "trail",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "dug",
+    "end": "mat",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "dugs",
+    "end": "spun",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "duh",
+    "end": "fah",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "duo",
+    "end": "eve",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "dust",
+    "end": "mare",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "dwell",
+    "end": "whine",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "dwt",
+    "end": "joy",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "edit",
+    "end": "anus",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "elm",
+    "end": "err",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "elms",
+    "end": "pacy",
+    "difficulty": "medium",
+    "optimal_moves": 7
+  },
+  {
+    "start": "else",
+    "end": "tube",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "ence",
+    "end": "ikon",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "erg",
+    "end": "apt",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "est",
+    "end": "yay",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "eve",
+    "end": "ago",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "false",
+    "end": "virus",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "fame",
+    "end": "tool",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "faux",
+    "end": "flip",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "fears",
+    "end": "stupe",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "fed",
+    "end": "rep",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "ferry",
+    "end": "daily",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "few",
+    "end": "pig",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "fid",
+    "end": "mog",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "fig",
+    "end": "map",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "fill",
+    "end": "zest",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "fir",
+    "end": "cab",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "fir",
+    "end": "nae",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "fit",
+    "end": "fps",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "fit",
+    "end": "pet",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "fix",
+    "end": "cat",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "fixes",
+    "end": "scoop",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "flail",
+    "end": "glare",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "flawy",
+    "end": "fusty",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "flu",
+    "end": "cru",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "foe",
+    "end": "rid",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "fond",
+    "end": "tier",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "fools",
+    "end": "bides",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "fop",
+    "end": "fin",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "fox",
+    "end": "tar",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "frank",
+    "end": "while",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "freak",
+    "end": "cling",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "freed",
+    "end": "scowl",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "froe",
+    "end": "stem",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "ftp",
+    "end": "lop",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "fur",
+    "end": "set",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "fury",
+    "end": "bail",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "fwy",
+    "end": "cab",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "gas",
+    "end": "low",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "gauzy",
+    "end": "fangs",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "geese",
+    "end": "loops",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "gem",
+    "end": "dag",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "gie",
+    "end": "mic",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "gig",
+    "end": "keg",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "glade",
+    "end": "crime",
+    "difficulty": "hard",
+    "optimal_moves": 4
+  },
+  {
+    "start": "glare",
+    "end": "thing",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "glee",
+    "end": "beat",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "gloom",
+    "end": "shape",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "glue",
+    "end": "perv",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "goby",
+    "end": "haes",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "good",
+    "end": "gist",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "gos",
+    "end": "dag",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "got",
+    "end": "aid",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "grain",
+    "end": "graft",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "grans",
+    "end": "hunky",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "grasp",
+    "end": "cheat",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "grim",
+    "end": "fair",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "groan",
+    "end": "grate",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "gross",
+    "end": "crest",
+    "difficulty": "hard",
+    "optimal_moves": 3
+  },
+  {
+    "start": "grub",
+    "end": "dive",
+    "difficulty": "medium",
+    "optimal_moves": 7
+  },
+  {
+    "start": "gummy",
+    "end": "lobed",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "gut",
+    "end": "tel",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "hae",
+    "end": "def",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "handy",
+    "end": "gaily",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "harp",
+    "end": "many",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "hasps",
+    "end": "snick",
+    "difficulty": "hard",
+    "optimal_moves": 10
+  },
+  {
+    "start": "hasty",
+    "end": "nurse",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "have",
+    "end": "view",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "hawk",
+    "end": "duct",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "hay",
+    "end": "cut",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "hays",
+    "end": "form",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "heals",
+    "end": "mimer",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "heave",
+    "end": "there",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "held",
+    "end": "salt",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "hem",
+    "end": "bar",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "hem",
+    "end": "dye",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "her",
+    "end": "fez",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "herd",
+    "end": "wait",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "here",
+    "end": "lime",
+    "difficulty": "medium",
+    "optimal_moves": 3
+  },
+  {
+    "start": "hexad",
+    "end": "pulpy",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "hexes",
+    "end": "magma",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "hid",
+    "end": "art",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "him",
+    "end": "bad",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "hind",
+    "end": "page",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "hist",
+    "end": "bred",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "hod",
+    "end": "foo",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "hoed",
+    "end": "rasp",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "hook",
+    "end": "hint",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "hop",
+    "end": "bun",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "idles",
+    "end": "unmet",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "ids",
+    "end": "acc",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "illus",
+    "end": "opium",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "incs",
+    "end": "yore",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "ind",
+    "end": "ist",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "info",
+    "end": "aced",
+    "difficulty": "medium",
+    "optimal_moves": 7
+  },
+  {
+    "start": "inks",
+    "end": "vile",
+    "difficulty": "medium",
+    "optimal_moves": 7
+  },
+  {
+    "start": "irk",
+    "end": "lea",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "jack",
+    "end": "limb",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "jam",
+    "end": "aim",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "jam",
+    "end": "roo",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "jar",
+    "end": "fed",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "job",
+    "end": "pop",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "jog",
+    "end": "fox",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "jug",
+    "end": "due",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "kaed",
+    "end": "tail",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "keep",
+    "end": "hold",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "kiva",
+    "end": "bash",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "knew",
+    "end": "grow",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "koa",
+    "end": "ful",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "lah",
+    "end": "gib",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "lap",
+    "end": "sat",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "lat",
+    "end": "yea",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "lav",
+    "end": "fat",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "law",
+    "end": "pay",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "leash",
+    "end": "write",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "least",
+    "end": "shone",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "let",
+    "end": "far",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "lib",
+    "end": "job",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "lice",
+    "end": "leak",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "lid",
+    "end": "ban",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "limb",
+    "end": "gips",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "lit",
+    "end": "rod",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "lobos",
+    "end": "pions",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "lord",
+    "end": "dint",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "loris",
+    "end": "quant",
+    "difficulty": "hard",
+    "optimal_moves": 10
+  },
+  {
+    "start": "lose",
+    "end": "beer",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "loud",
+    "end": "soul",
+    "difficulty": "medium",
+    "optimal_moves": 3
+  },
+  {
+    "start": "love",
+    "end": "sake",
+    "difficulty": "medium",
+    "optimal_moves": 3
+  },
+  {
+    "start": "lunk",
+    "end": "herd",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "mams",
+    "end": "tzar",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "man",
+    "end": "pat",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "mana",
+    "end": "tuis",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "mane",
+    "end": "paid",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "many",
+    "end": "tidy",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "march",
+    "end": "bench",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "mass",
+    "end": "bail",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "mech",
+    "end": "bear",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "meet",
+    "end": "pair",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "meth",
+    "end": "kyle",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "mew",
+    "end": "lvi",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "mfg",
+    "end": "row",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "middy",
+    "end": "loden",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "mill",
+    "end": "bear",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "mind",
+    "end": "pere",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "misos",
+    "end": "wonky",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "mix",
+    "end": "dig",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "mkt",
+    "end": "pyx",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "modi",
+    "end": "hook",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "mon",
+    "end": "fan",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "more",
+    "end": "lain",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "mots",
+    "end": "tali",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "move",
+    "end": "rail",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "mucus",
+    "end": "thews",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "muons",
+    "end": "crick",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "murky",
+    "end": "saved",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "nails",
+    "end": "smoke",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "name",
+    "end": "whew",
+    "difficulty": "medium",
+    "optimal_moves": 7
+  },
+  {
+    "start": "new",
+    "end": "vol",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "nooks",
+    "end": "rifer",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "not",
+    "end": "sat",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "not",
+    "end": "ten",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "now",
+    "end": "lid",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "nulls",
+    "end": "bleat",
+    "difficulty": "hard",
+    "optimal_moves": 10
+  },
+  {
+    "start": "numen",
+    "end": "ruins",
+    "difficulty": "hard",
+    "optimal_moves": 10
+  },
+  {
+    "start": "oar",
+    "end": "jig",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "odd",
+    "end": "bad",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "ogle",
+    "end": "byes",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "old",
+    "end": "fur",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "old",
+    "end": "orb",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "omit",
+    "end": "awed",
+    "difficulty": "medium",
+    "optimal_moves": 7
+  },
+  {
+    "start": "once",
+    "end": "hate",
+    "difficulty": "medium",
+    "optimal_moves": 7
+  },
+  {
+    "start": "orang",
+    "end": "deeds",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "our",
+    "end": "dig",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "out",
+    "end": "log",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "owe",
+    "end": "eye",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "pace",
+    "end": "meat",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "pact",
+    "end": "guvs",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "pal",
+    "end": "lip",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "palsy",
+    "end": "shall",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "pan",
+    "end": "pop",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "past",
+    "end": "what",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "patty",
+    "end": "snort",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "peace",
+    "end": "clock",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "peart",
+    "end": "manna",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "peri",
+    "end": "nail",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "peril",
+    "end": "hangs",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "perp",
+    "end": "wogs",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "pet",
+    "end": "van",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "petty",
+    "end": "pipit",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "pew",
+    "end": "wit",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "phase",
+    "end": "trick",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "phi",
+    "end": "gos",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "pho",
+    "end": "hos",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "phone",
+    "end": "dying",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "pie",
+    "end": "joy",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "pinch",
+    "end": "react",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "piny",
+    "end": "giro",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "pitch",
+    "end": "teach",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "plan",
+    "end": "flex",
+    "difficulty": "medium",
+    "optimal_moves": 3
+  },
+  {
+    "start": "plant",
+    "end": "bride",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "pods",
+    "end": "marc",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "point",
+    "end": "brisk",
+    "difficulty": "hard",
+    "optimal_moves": 4
+  },
+  {
+    "start": "pol",
+    "end": "nim",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "pole",
+    "end": "jack",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "pood",
+    "end": "tope",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "price",
+    "end": "spare",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "prime",
+    "end": "stoke",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "print",
+    "end": "clang",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "pub",
+    "end": "did",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "puli",
+    "end": "pant",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "pulpy",
+    "end": "ditsy",
+    "difficulty": "hard",
+    "optimal_moves": 10
+  },
+  {
+    "start": "pump",
+    "end": "seed",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "put",
+    "end": "hid",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "quit",
+    "end": "writ",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "quite",
+    "end": "think",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "quota",
+    "end": "clink",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "race",
+    "end": "writ",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "rag",
+    "end": "oud",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "rag",
+    "end": "row",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "rale",
+    "end": "sloe",
+    "difficulty": "medium",
+    "optimal_moves": 7
+  },
+  {
+    "start": "ram",
+    "end": "dew",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "ran",
+    "end": "ten",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "rang",
+    "end": "teen",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "rants",
+    "end": "proms",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "rat",
+    "end": "day",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "rate",
+    "end": "pass",
+    "difficulty": "medium",
+    "optimal_moves": 3
+  },
+  {
+    "start": "rathe",
+    "end": "snowy",
+    "difficulty": "hard",
+    "optimal_moves": 10
+  },
+  {
+    "start": "ratty",
+    "end": "smarm",
+    "difficulty": "hard",
+    "optimal_moves": 10
+  },
+  {
+    "start": "rays",
+    "end": "alow",
+    "difficulty": "medium",
+    "optimal_moves": 7
+  },
+  {
+    "start": "rcd",
+    "end": "dux",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "react",
+    "end": "pitch",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "rede",
+    "end": "gars",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "rein",
+    "end": "mane",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "reins",
+    "end": "gnarl",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "rems",
+    "end": "slid",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "rends",
+    "end": "ranch",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "rep",
+    "end": "bag",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "rev",
+    "end": "din",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "rib",
+    "end": "yes",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "ride",
+    "end": "dame",
+    "difficulty": "medium",
+    "optimal_moves": 3
+  },
+  {
+    "start": "rim",
+    "end": "boa",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "rinds",
+    "end": "color",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "rip",
+    "end": "lek",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "riyal",
+    "end": "older",
+    "difficulty": "hard",
+    "optimal_moves": 10
+  },
+  {
+    "start": "rob",
+    "end": "log",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "rocs",
+    "end": "boar",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "roe",
+    "end": "pep",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "roger",
+    "end": "blink",
+    "difficulty": "hard",
+    "optimal_moves": 10
+  },
+  {
+    "start": "rook",
+    "end": "deed",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "roost",
+    "end": "lifts",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "route",
+    "end": "dowdy",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "rug",
+    "end": "sad",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "ruin",
+    "end": "bast",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "rule",
+    "end": "miss",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "sac",
+    "end": "the",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "sad",
+    "end": "mon",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "sag",
+    "end": "tip",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "saga",
+    "end": "brad",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "sago",
+    "end": "pipe",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "sake",
+    "end": "dash",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "sat",
+    "end": "dip",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "sate",
+    "end": "duly",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "savoy",
+    "end": "sofar",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "scale",
+    "end": "stain",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "scalp",
+    "end": "quite",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "scarf",
+    "end": "dying",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "scout",
+    "end": "stage",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "seat",
+    "end": "sway",
+    "difficulty": "medium",
+    "optimal_moves": 2
+  },
+  {
+    "start": "seen",
+    "end": "will",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "set",
+    "end": "rub",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "shaft",
+    "end": "apace",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "shako",
+    "end": "trick",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "shawl",
+    "end": "smite",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "sheep",
+    "end": "bread",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "shoat",
+    "end": "alate",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "shoer",
+    "end": "terce",
+    "difficulty": "hard",
+    "optimal_moves": 10
+  },
+  {
+    "start": "shown",
+    "end": "helps",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "sill",
+    "end": "dark",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "sill",
+    "end": "elds",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "sirs",
+    "end": "cist",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "sit",
+    "end": "gin",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "sit",
+    "end": "ooh",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "six",
+    "end": "der",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "six",
+    "end": "vie",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "size",
+    "end": "rock",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "skirt",
+    "end": "scaly",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "sky",
+    "end": "hen",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "slink",
+    "end": "plain",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "slit",
+    "end": "sort",
+    "difficulty": "medium",
+    "optimal_moves": 3
+  },
+  {
+    "start": "slob",
+    "end": "tour",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "slum",
+    "end": "pons",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "smack",
+    "end": "wrung",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "smear",
+    "end": "freak",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "smite",
+    "end": "prick",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "sneer",
+    "end": "broom",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "snort",
+    "end": "plant",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "snout",
+    "end": "whole",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "soap",
+    "end": "menu",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "soft",
+    "end": "holy",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "some",
+    "end": "sang",
+    "difficulty": "medium",
+    "optimal_moves": 3
+  },
+  {
+    "start": "soon",
+    "end": "mice",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "soup",
+    "end": "cast",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "sow",
+    "end": "wit",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "sown",
+    "end": "tidy",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "spays",
+    "end": "vinas",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "spike",
+    "end": "bring",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "spun",
+    "end": "gout",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "spy",
+    "end": "fit",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "stand",
+    "end": "flask",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "sting",
+    "end": "gaunt",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "stir",
+    "end": "clad",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "stirk",
+    "end": "tiffs",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "stony",
+    "end": "whole",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "stout",
+    "end": "brink",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "stung",
+    "end": "shiny",
+    "difficulty": "hard",
+    "optimal_moves": 4
+  },
+  {
+    "start": "styli",
+    "end": "celts",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "sulk",
+    "end": "paps",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "sup",
+    "end": "yid",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "surd",
+    "end": "hort",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "surg",
+    "end": "sect",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "swat",
+    "end": "surf",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "swine",
+    "end": "mewls",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "swirl",
+    "end": "mitts",
+    "difficulty": "hard",
+    "optimal_moves": 10
+  },
+  {
+    "start": "swoon",
+    "end": "click",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "sword",
+    "end": "small",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "tall",
+    "end": "laid",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "tbs",
+    "end": "don",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "test",
+    "end": "pack",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "the",
+    "end": "fir",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "theme",
+    "end": "stour",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "thine",
+    "end": "snout",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "tic",
+    "end": "jew",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "tier",
+    "end": "root",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "til",
+    "end": "asp",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "tin",
+    "end": "rod",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "told",
+    "end": "whit",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "tom",
+    "end": "ear",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "tons",
+    "end": "engs",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "top",
+    "end": "fun",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "torts",
+    "end": "venge",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "tote",
+    "end": "drys",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "tout",
+    "end": "lock",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "towel",
+    "end": "rider",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "toy",
+    "end": "lay",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "toy",
+    "end": "mig",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "trade",
+    "end": "store",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "train",
+    "end": "grind",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "tramp",
+    "end": "grunt",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "tres",
+    "end": "shed",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "trot",
+    "end": "glue",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "trots",
+    "end": "steam",
+    "difficulty": "hard",
+    "optimal_moves": 10
+  },
+  {
+    "start": "tsars",
+    "end": "clods",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "tug",
+    "end": "bit",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "tugs",
+    "end": "pour",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "tums",
+    "end": "mitt",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "turf",
+    "end": "coma",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "uhf",
+    "end": "emf",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "undo",
+    "end": "tits",
+    "difficulty": "medium",
+    "optimal_moves": 7
+  },
+  {
+    "start": "unsex",
+    "end": "idler",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "van",
+    "end": "sun",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "vast",
+    "end": "pope",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "vatus",
+    "end": "valid",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "veges",
+    "end": "pater",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "vena",
+    "end": "fret",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "vhf",
+    "end": "elf",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "vice",
+    "end": "best",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "vie",
+    "end": "pig",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "viz",
+    "end": "ton",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "vol",
+    "end": "fox",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "vote",
+    "end": "bird",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "wage",
+    "end": "full",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "wake",
+    "end": "vain",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "wand",
+    "end": "bide",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "ward",
+    "end": "soil",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "was",
+    "end": "nay",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "wat",
+    "end": "pan",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "watt",
+    "end": "yell",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "waw",
+    "end": "tug",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "wax",
+    "end": "par",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "wax",
+    "end": "pkt",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "waxed",
+    "end": "reuse",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "weal",
+    "end": "soft",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "wee",
+    "end": "wag",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "wells",
+    "end": "kitty",
+    "difficulty": "hard",
+    "optimal_moves": 7
+  },
+  {
+    "start": "welt",
+    "end": "auth",
+    "difficulty": "medium",
+    "optimal_moves": 6
+  },
+  {
+    "start": "west",
+    "end": "dull",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "whin",
+    "end": "team",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "whom",
+    "end": "tire",
+    "difficulty": "medium",
+    "optimal_moves": 7
+  },
+  {
+    "start": "wick",
+    "end": "laid",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "win",
+    "end": "big",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "wit",
+    "end": "pal",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "wolf",
+    "end": "lode",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "woo",
+    "end": "for",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "wood",
+    "end": "ball",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "world",
+    "end": "court",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "worse",
+    "end": "tucks",
+    "difficulty": "hard",
+    "optimal_moves": 8
+  },
+  {
+    "start": "wring",
+    "end": "swung",
+    "difficulty": "hard",
+    "optimal_moves": 5
+  },
+  {
+    "start": "write",
+    "end": "faint",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "wrung",
+    "end": "track",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "wry",
+    "end": "nit",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "wurst",
+    "end": "route",
+    "difficulty": "hard",
+    "optimal_moves": 6
+  },
+  {
+    "start": "xii",
+    "end": "lit",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "xxi",
+    "end": "vie",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "xxv",
+    "end": "iii",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "yam",
+    "end": "yes",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "yap",
+    "end": "lii",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "year",
+    "end": "haul",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  },
+  {
+    "start": "yes",
+    "end": "sac",
+    "difficulty": "easy",
+    "optimal_moves": 4
+  },
+  {
+    "start": "yet",
+    "end": "gad",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "yet",
+    "end": "gut",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "yip",
+    "end": "dos",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "yoke",
+    "end": "port",
+    "difficulty": "medium",
+    "optimal_moves": 3
+  },
+  {
+    "start": "york",
+    "end": "fete",
+    "difficulty": "medium",
+    "optimal_moves": 4
+  },
+  {
+    "start": "yow",
+    "end": "pom",
+    "difficulty": "easy",
+    "optimal_moves": 2
+  },
+  {
+    "start": "yum",
+    "end": "lux",
+    "difficulty": "easy",
+    "optimal_moves": 3
+  },
+  {
+    "start": "zests",
+    "end": "valse",
+    "difficulty": "hard",
+    "optimal_moves": 9
+  },
+  {
+    "start": "zing",
+    "end": "taut",
+    "difficulty": "medium",
+    "optimal_moves": 5
+  }
+]

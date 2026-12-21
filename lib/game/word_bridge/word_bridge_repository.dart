@@ -111,6 +111,8 @@ class WordBridgeRepository {
       if (path.any((w) => !words.contains(w))) {
         throw const FormatException('Demo word list was not installed');
       }
+      final shortest =
+          WordBridgeRules.shortestPath(words, path.first, path.last);
       await _saveDemo(<String, dynamic>{
         'id': 'demo-${DateTime.now().microsecondsSinceEpoch}',
         'start': path.first,
@@ -124,7 +126,7 @@ class WordBridgeRepository {
         'partner_ready': false,
         'your_turn': true,
         'partner_online': false,
-        'minimum_moves': path.length - 1,
+        'minimum_moves': shortest.length - 1,
         'solution': null,
         'demo_path': path,
         'moves': <dynamic>[],
